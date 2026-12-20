@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "segcert-lab"
+version = "0.1.0"
+description = "Exact simulation of certifying segmentation performance gains under benchmark reweighting (arXiv:2612.28719)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["segcert_lab"]
